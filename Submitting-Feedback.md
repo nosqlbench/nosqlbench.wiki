@@ -31,7 +31,7 @@ Guidelines for bug reports:
    reported.
 
 2. **Check if the issue has been fixed** &mdash; try to reproduce it using the
-   latest version of DSBench.
+   latest version of NoSQLBench.
 
 3. **Isolate the problem** &mdash; create a test scenario that makes it easy to demonstrate the problem.
 
